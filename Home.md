@@ -1,0 +1,1 @@
+Welcome to the Strange Library wiki! All of the features provided by Strange Library are accessed through the `StrangeLib` global. Check the sidebar for a list of pages documenting individual features.
