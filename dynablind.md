@@ -9,7 +9,6 @@
   * Returns the required score for a particular blind.
   * `base` is an optional parameter, defaulting to the current base blind size for the current ante and stake.
   * `blind` should be a blind table, not a key to a blind. Use `G.P_BLINDS` if you have only a key.
-  * If you're using [Talisman](https://github.com/MathIsFun0/Talisman), this method will return a bignum.
 * `StrangeLib.dynablind.update_blind_scores(which)`
   * Call this function to update the displayed sizes of blinds. (ex. when your boss is disabled)
     * Called automatically whenever new blinds are loaded (new ante/boss reroll).
