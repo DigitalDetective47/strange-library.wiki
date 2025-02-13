@@ -9,3 +9,9 @@ The rest of this page is dedicated to documenting singleton functions that are p
   * Adds many items into a table at once, as if a variant of `SMODS.merge_defaults` for arrays.
   * Equivalent to repeatedly calling `table.insert` with each element of `src`.
   * `src` should be an array of elements to add.
+* `StrangeLib.make_boosters(base_key, normal_poses, jumbo_poses, mega_poses, common_values, pack_size)`
+  * Bulk create booster packs.
+  * `base_key` is the key to use for the booster packs, excluding `normal`/`jumbo`/`mega` and any numerical identifier.
+  * `normal_poses`, `jumbo_poses`, and `mega_poses` are arrays of positions for booster pack sprites. These arrays also control how many boosters of each type are created.
+  * `common_values` is a table containing fields that will be assigned to all of the created booster packs. This is where most of the data that defines the packs should go.
+  * `pack_size` determines the number of cards in a normal size pack. Jumbo packs will always have 2 more, and mega packs will allow the player to select two cards.
