@@ -17,3 +17,6 @@
 * `Blind:score(self, base) -> number`
   * A new element in `SMODS.Blind` objects. Allows you to define a custom score function. `base` is the base blind size.
   * If omitted, uses the default method of multiplying `base` by `self.mult`.
+* `G.localization.descriptions.Blind[key].score_at_least`
+  * Replaces the default scoring requirement text. (ex. &ldquo;2&times; Base&rdquo;)
+  * Goes in the same table as the `name` and `text` keys in the localization.
