@@ -15,3 +15,5 @@ The rest of this page is dedicated to documenting singleton functions that are p
   * `normal_poses`, `jumbo_poses`, and `mega_poses` are arrays of positions for booster pack sprites. These arrays also control how many boosters of each type are created.
   * `common_values` is a table containing fields that will be assigned to all of the created booster packs. This is where most of the data that defines the packs should go.
   * `pack_size` determines the number of cards in a normal size pack. Jumbo packs will always have 2 more, and mega packs will allow the player to select two cards.
+* `StrangeLib.load_compat()`
+  * Loads and runs all lua files in the `/compat` subdirectory whose name (without extension) matches the mod ID of a loaded mod, or whose ID is provided by a loaded mod. Note that the typical order of operations for mod loading still applies. (ex. You cannot reference objects defined by a mod loaded after yours)
