@@ -23,3 +23,6 @@ The rest of this page is dedicated to documenting singleton functions that are p
   * Convert a set into a list.
 * `StrangeLib.ltr(a, b) -> boolean`
   * Comparison function that orders cards from left to right.
+* `StrangeLib.update_challenge_restrictions(filename)`
+  * Adds new banned items to existing challenges, specified in a JSON document.
+    * This should map challenge keys to the corresponding additions to the `restrictions` table. See the [Steamodded documentation](https://github.com/Steamodded/smods/wiki/SMODS.Challenge) for more details.
