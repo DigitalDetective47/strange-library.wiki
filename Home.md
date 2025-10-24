@@ -21,3 +21,5 @@ The rest of this page is dedicated to documenting singleton functions that are p
   * Convert a list (mapping of `integer` keys to items) into a set (mapping of items to `true`).
 * `StrangeLib.as_list(set) -> T[]`
   * Convert a set into a list.
+* `StrangeLib.ltr(a, b) -> boolean`
+  * Comparison function that orders cards from left to right.
