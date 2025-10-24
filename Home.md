@@ -17,3 +17,7 @@ The rest of this page is dedicated to documenting singleton functions that are p
   * `pack_size` determines the number of cards in a normal size pack. Jumbo packs will always have 2 more, and mega packs will allow the player to select two cards.
 * `StrangeLib.load_compat()`
   * Loads and runs all lua files in the `/compat` subdirectory whose name (without extension) matches the mod ID of a loaded mod, or whose ID is provided by a loaded mod. Note that the typical order of operations for mod loading still applies. (ex. You cannot reference objects defined by a mod loaded after yours)
+* `StrangeLib.as_set(list) -> table<T, true>`
+  * Convert a list (mapping of `integer` keys to items) into a set (mapping of items to `true`).
+* `StrangeLib.as_list(set) -> T[]`
+  * Convert a set into a list.
