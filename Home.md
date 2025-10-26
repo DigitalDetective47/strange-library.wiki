@@ -26,3 +26,5 @@ The rest of this page is dedicated to documenting singleton functions that are p
 * `StrangeLib.update_challenge_restrictions(filename)`
   * Adds new banned items to existing challenges, specified in a JSON document.
     * This should map challenge keys to the corresponding additions to the `restrictions` table. See the [Steamodded documentation](https://github.com/Steamodded/smods/wiki/SMODS.Challenge) for more details.
+* `StrangeLib.key_to_comparator(key_func) -> function`
+  * Converts a function that returns a key to sort by into a comparator function compatible with [`table.sort`](https://www.lua.org/pil/19.3.html).
