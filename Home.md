@@ -28,3 +28,6 @@ The rest of this page is dedicated to documenting singleton functions that are p
     * This should map challenge keys to the corresponding additions to the `restrictions` table. See the [Steamodded documentation](https://github.com/Steamodded/smods/wiki/SMODS.Challenge) for more details.
 * `StrangeLib.key_to_comparator(key_func) -> function`
   * Converts a function that returns a key to sort by into a comparator function compatible with [`table.sort`](https://www.lua.org/pil/19.3.html).
+* `StrangeLib.assert(call) -> unknown`
+  * Serves the same function as as [`assert`](https://www.lua.org/pil/8.3.html), but sends an error message to the lovely console instead of crashing the game.
+    * If the first return is `nil` or `false`, then the second argument is used as an error code and nothing is returned. Otherwise the return values from the calls are passed through.
