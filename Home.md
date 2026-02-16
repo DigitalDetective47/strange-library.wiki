@@ -31,3 +31,9 @@ The rest of this page is dedicated to documenting singleton functions that are p
 * `StrangeLib.assert(call) -> unknown`
   * Serves the same function as as [`assert`](https://www.lua.org/pil/8.3.html), but sends an error message to the lovely console instead of crashing the game.
     * If the first return is `nil` or `false`, then the second argument is used as an error code and nothing is returned. Otherwise the return values from the calls are passed through.
+* `context.hand_total`
+  * Context that occurs after the hand score is calculated but before it is added to the round total.
+  * ```lua
+    context.cardarea, context.full_hand, context.scoring_hand, context.scoring_name, context.poker_hands
+    context.hand_total -- value to flag this context, also is the total score for the current hand
+    ```
